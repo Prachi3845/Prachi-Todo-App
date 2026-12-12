@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prachi's Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My Task Manager</h1>
+            <p>Plan your day, one task at a time.</p>
+        </header>
+
+        <!-- Date and Time -->
+        <div class="datetime">
+            <p id="current-date">Date</p>
+            <p id="current-time">Time</p>
+        </div>
+
+        <!-- Add Task -->
+        <form id="form">
+            <input
+                type="text"
+                id="text"
+                placeholder="Enter your task..."
+                autocomplete="off"
+            >
+            <button type="submit">+ Add Task</button>
+        </form>
+
+        <!-- Task Counter -->
+        <div class="task-info">
+            <h3>My Tasks</h3>
+            <p id="count">0 left</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button type="button" data-filter="all">All</button>
+            <button type="button" data-filter="active">Active</button>
+            <button type="button" data-filter="done">Done</button>
+        </div>
+
+        <!-- Task List -->
+        <ul id="list"></ul>
+
+        <!-- Clear Completed -->
+        <button type="button" id="clear-completed">
+            Clear Completed
+        </button>
+
+    </div>
+
+</body>
+</html>
